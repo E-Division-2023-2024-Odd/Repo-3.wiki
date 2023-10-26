@@ -1,1 +1,0 @@
-Pujari bot
