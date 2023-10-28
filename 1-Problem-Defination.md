@@ -38,6 +38,7 @@ SL.NO | Observation from Surveys | Requirements
 <html xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 
 ###3.3 Identifying Client's Objectives:
+
 <html xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
 
@@ -121,7 +122,7 @@ td
 
 Si No | Objective
 -- | --
-1 | The Machine Should be Automatic
+1 | The Machine Should be semi-Automatic
 2 | The Machine Should be Portable
 3 | It Should be Remote Controller
 
@@ -132,3 +133,5 @@ Si No | Objective
 
 </html>
 
+   ### Problem definition (version 1.1)
+  Design a Semi-Automatic Pujari Bot Which Is User Friendly and Easily Offerable It Should Be Portable.The Machine Should Control With Remote.The Backup Sholud Be Good And Fast Charging.
