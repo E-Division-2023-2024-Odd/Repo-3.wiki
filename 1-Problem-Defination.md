@@ -234,4 +234,4 @@ Si No | Constraint
 </html>
 
    ### Problem definition (version 1.2)
-     
+  Design a semi-automatic Pujari Bot which is user friendly and easily offerable it should be portable.The machine should control with remote. The battery backup should be good and fast charging. It should not exceed more than 5000. It should occupy the space by 2ft by 2ft.  The speed of the rotation is 5 RPM  . The machine should take time for one round . maximum 5 seconds.The machine should work for 2 hours. Weight of the machine would be within 6KG.      
