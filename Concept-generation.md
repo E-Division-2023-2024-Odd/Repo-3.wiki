@@ -108,4 +108,6 @@ Si No | Function
 ### C. Morphological chart
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-3/assets/147840247/1ae9cc9b-e028-419e-a7f3-d68ba558e306)
 
+### # D. Generated concepts.
+
 
