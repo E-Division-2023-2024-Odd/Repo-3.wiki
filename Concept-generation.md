@@ -105,3 +105,5 @@ Si No | Function
 
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-3/assets/147840247/b87f39bf-6742-444c-ae80-1c77e26cbf75)
 
+### C. Morphological chart
+
