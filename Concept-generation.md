@@ -7,7 +7,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 <meta name=ProgId content=PowerPoint.Slide>
 <meta name=Generator content="Microsoft PowerPoint 15">
-<style>
+
 <!--tr
 	{mso-height-source:auto;}
 col
@@ -15,6 +15,8 @@ col
 td
 	{padding-top:1.0px;
 	padding-right:1.0px;
+![Screenshot (4)](https://github.com/E-Division-2023-2024-Odd/Repo-3/assets/147840247/b5c25fb5-f814-44d0-a967-e3629ae29086)
+
 	padding-left:1.0px;
 	mso-ignore:padding;
 	color:windowtext;
@@ -73,7 +75,7 @@ td
 	padding-top:3.6pt;
 	padding-right:7.2pt;}
 -->
-</style>
+
 </head>
 
 <body>
@@ -91,11 +93,15 @@ Si No | Function
 6 | Sence The Water
 7 | Switch On/Off
 8 | Create Sound Using Plate Hammer
-9 | Teertha Distrubutive
-
+9 | Teertha Distrubution
 
 
 <!--EndFragment-->
 </body>
 
 </html>
+
+### B. Function Tree
+
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-3/assets/147840247/b87f39bf-6742-444c-ae80-1c77e26cbf75)
+
