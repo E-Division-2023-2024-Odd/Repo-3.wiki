@@ -1,4 +1,4 @@
-### A. List of function
+### ### A. List of function
 
 <html xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -204,5 +204,15 @@ SI NO | Sub Functions | Concept 1 | Concept 2 | Concept 3
 </body>
 
 </html>
+ 
+### Concept 1
 
+![WhatsApp Image 2023-10-29 at 13 14 44_00b2e219](https://github.com/E-Division-2023-2024-Odd/Repo-3/assets/147840247/b2a4321d-643d-47b5-b8b4-09f659d425f9)
+ 
+### Concept 2
 
+![WhatsApp Image 2023-10-29 at 11 36 48_8331821a](https://github.com/E-Division-2023-2024-Odd/Repo-3/assets/147840247/4776fa0e-2956-4180-a0e8-e30eb945efb0)
+
+### Concept 3
+
+![WhatsApp Image 2023-10-29 at 11 36 48_2051c045](https://github.com/E-Division-2023-2024-Odd/Repo-3/assets/147840247/1bf90eae-5a31-467b-b421-22cbad468d9c)
