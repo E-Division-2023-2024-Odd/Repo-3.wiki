@@ -91,11 +91,11 @@ td
 
 SL NO | Student Name | Roll No | USN | Mobile Number
 -- | -- | -- | -- | --
-1 | Siddavva M Meti | 5 | 01FE23BME141 | 8904317975
-2 | Sanjana Shabalad | 5 | 01FE23BME143 | 8088052799
-3 | Prajwal Mudhol | 5 | 01FE23BCV097 | 6361674383
-4 | Mahesh | 5 | 01FE23BCV098 | 7411353610
-5 | Sandesh Teekappanavar | 5 | 01FE23BME148 | 9902935839
+1 | Siddavva M Meti | 533 | 01FE23BME141 | 8904317975
+2 | Sanjana Shabalad | 535 | 01FE23BME143 | 8088052799
+3 | Prajwal Mudhol | 557 | 01FE23BCV097 | 6361674383
+4 | Mahesh | 558 | 01FE23BCV098 | 7411353610
+5 | Sandesh Teekappanavar | 540 | 01FE23BME148 | 9902935839
 
 
 
