@@ -13,12 +13,12 @@
 2 | How much space did machine should occupy ? | 2ft by 2ft by 2ft |   |   | yes
 3 | The machine should be fixed or portable? | portable | yes |   |  
 4 | What is your budget? | within 5000 |   |   | yes
-5 | how long should machine work? | The machine should work for 2 hours |   |   | yes
-6 | What should  machine do for you? | create sound using plate and hammer, Distrubute teertha |   | yes |  
+5 | How long should machine work? | The machine should work for 2 hours |   |   | yes
+6 | What should  machine do for you? | create sound using plate and hammer, Distrubute thirtha |   | yes |  
 7 | At what speed the round should be ? | 5 rpm |   |   | yes
-8 | it should voice controller or remote controller? | remote controller | yes |   |  
-9 | do you want machine to contain devotional songs? | NO |   | yes |  
-10 | what should be the weight? | within 6kg |   |   | yes
+8 | It should be voice controller or remote controller? | remote controller | yes |   |  
+9 | Do you want machine to contain any devotional songs? | NO |   | yes |  
+10 | What should be the weight of the machine? | within 6kg |   |   | yes
 
 <!--EndFragment-->
 </body>
@@ -134,7 +134,7 @@ Si No | Objective
 </html>
 
    ### Problem definition (version 1.1)
-  Design a Semi-Automatic Pujari Bot Which Is User Friendly and Easily Offerable It Should Be Portable.The Machine Should Control With Remote.The Backup Sholud Be Good And Fast Charging.
+  Design is a semi-automatic pujari bot machine,which is able to do two functions.Firstly,creating a sound using the plate and hammer.The second function is the thirtha distribution.The machine should be easily portable and user friendly.The machine must not exceed the space of 2ft by 2ft by 2ft and budget should be within Rs.5000.The machine has to work for atleast 2 hours continuously.The speed of the round should be 5rpm.The machine has to be controlled by remote controller.Alert the user after the completion of process.The weigth of the machine should be within 6kg.
 
 ###   3.4 Identify constraints:
   <html xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -233,8 +233,7 @@ Si No | Constraint
 
 </html>
 
-   ### Problem definition (version 1.2)
-  Design a semi-automatic Pujari Bot which is user friendly and easily offerable it should be portable.The machine should control with remote. The battery backup should be good and fast charging. It should not exceed more than 5000. It should occupy the space by 2ft by 2ft.  The speed of the rotation is 5 RPM  . The machine should take time for one round . maximum 5 seconds.The machine should work for 2 hours. Weight of the machine would be within 6KG.      
+   ### Problem definition (version 1.2)      
 
 ### 3.5 Establish Functions
 <html xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -324,6 +323,5 @@ Si No | Function
 
 
 ### Problem definition (version 1.3)
- Design a semi-automatic Pujari Bot which is user friendly and easily offerable it should be portable.The machine should control with remote. The battery backup should be good and fast charging. It should not exceed more than 5000. It should occupy the space by 2ft by 2ft. The speed of the rotation is 5 RPM . The machine should take time for one round . maximum 5 seconds.The machine should work for 2 hours. Weight of the machine would be within 6KG.It Should Help Users Customize Their Pujas By Selecting Specific Deities,Rituals And Offerings.The Machine Create Sound Using Plate And Hammer,Distrubutive Teertha.
 
 
