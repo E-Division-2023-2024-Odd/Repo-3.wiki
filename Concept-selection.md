@@ -6,7 +6,7 @@
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
 -- | -- | -- | -- | -- | --
 Safety | 7 | [+++] | [-] | datum | [++]
-Ease of use | 6 | [++] | [+++] | datum | [++]
+ | | [++] | [+++] | datum | [++]
 Portability | 2 | [-] | [+] | datum | [+]
 Use of standard parts | 1 | [--] | [--] | datum | [---]
 Cost | 3 | [+] | [+++] | datum | [-]
