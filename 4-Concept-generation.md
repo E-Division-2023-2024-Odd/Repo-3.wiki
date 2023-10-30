@@ -1,4 +1,4 @@
-4### A. List of function
+### A. List of function
 
 <html>
 <body>
