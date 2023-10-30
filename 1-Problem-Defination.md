@@ -311,7 +311,7 @@ td
 Si No | Function
 -- | --
 1 | The Machine Should Do Create Sound   Using Plate And Hammer.
-2 | Distrubutive   Teertha
+2 | Distribution of thirtha.
 
 
 
