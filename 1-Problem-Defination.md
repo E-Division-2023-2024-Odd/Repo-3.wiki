@@ -10,7 +10,7 @@
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
 1 | The machine should be automatic or manual? | Semi-automatic | yes |   |  
-2 | How much space did machine should occupy ? | 2ft by 2ft |   |   | yes
+2 | How much space did machine should occupy ? | 2ft by 2ft by 2ft |   |   | yes
 3 | The machine should be fixed or portable? | portable | yes |   |  
 4 | What is your budget? | within 5000 |   |   | yes
 5 | how long should machine work? | Thae machine should work for 2 hours |   |   | yes
