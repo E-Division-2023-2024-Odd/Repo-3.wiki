@@ -216,3 +216,7 @@ SI NO | Sub Functions | Concept 1 | Concept 2 | Concept 3
 ### Concept 3
 
 ![WhatsApp Image 2023-10-29 at 11 36 48_2051c045](https://github.com/E-Division-2023-2024-Odd/Repo-3/assets/147840247/1bf90eae-5a31-467b-b421-22cbad468d9c)
+
+### Concept 4
+
+![WhatsApp Image 2023-10-29 at 21 13 40_8626ad0c](https://github.com/E-Division-2023-2024-Odd/Repo-3/assets/147840247/9c63adfc-6131-42b0-b556-2ea5d4916310)
