@@ -220,7 +220,7 @@ td
 
 Si No | Constraint
 -- | --
-1 | The Machine Should Occupy The Space By   2ft by 2ft
+1 | The Machine Should Occupy The Space By   2ft by 2ft by 2ft
 2 | The Budget Within 5000
 3 | The Should Work For 2 Hours
 4 | The Speed Of Round Should 5rpm
