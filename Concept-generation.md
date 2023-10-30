@@ -1,104 +1,23 @@
 ### ### A. List of function
 
-<html xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<head>
-
-<meta name=ProgId content=PowerPoint.Slide>
-<meta name=Generator content="Microsoft PowerPoint 15">
-
-<!--tr
-	{mso-height-source:auto;}
-col
-	{mso-width-source:auto;}
-td
-	{padding-top:1.0px;
-	padding-right:1.0px;
-![Screenshot (4)](https://github.com/E-Division-2023-2024-Odd/Repo-3/assets/147840247/b5c25fb5-f814-44d0-a967-e3629ae29086)
-
-	padding-left:1.0px;
-	mso-ignore:padding;
-	color:windowtext;
-	font-size:18.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:Arial;
-	mso-generic-font-family:auto;
-	mso-font-charset:0;
-	text-align:general;
-	vertical-align:bottom;
-	border:none;
-	mso-background-source:auto;
-	mso-pattern:auto;}
-.oa1
-	{border-top:1.0pt solid white;
-	border-right:1.0pt solid white;
-	border-bottom:3.0pt solid white;
-	border-left:1.0pt solid white;
-	background:#4472C4;
-	mso-pattern:auto none;
-	vertical-align:top;
-	padding-bottom:3.6pt;
-	padding-left:7.2pt;
-	padding-top:3.6pt;
-	padding-right:7.2pt;}
-.oa2
-	{border-top:3.0pt solid white;
-	border-right:1.0pt solid white;
-	border-bottom:1.0pt solid white;
-	border-left:1.0pt solid white;
-	background:#CFD5EA;
-	mso-pattern:auto none;
-	vertical-align:top;
-	padding-bottom:3.6pt;
-	padding-left:7.2pt;
-	padding-top:3.6pt;
-	padding-right:7.2pt;}
-.oa3
-	{border:1.0pt solid white;
-	background:#E9EBF5;
-	mso-pattern:auto none;
-	vertical-align:top;
-	padding-bottom:3.6pt;
-	padding-left:7.2pt;
-	padding-top:3.6pt;
-	padding-right:7.2pt;}
-.oa4
-	{border:1.0pt solid white;
-	background:#CFD5EA;
-	mso-pattern:auto none;
-	vertical-align:top;
-	padding-bottom:3.6pt;
-	padding-left:7.2pt;
-	padding-top:3.6pt;
-	padding-right:7.2pt;}
--->
-
-</head>
-
+<html>
 <body>
-<!--StartFragment-->
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-
-
-Si No | Function
+Functions from User Perspective | Functions from Designer perspective
 -- | --
-1 | Hold The Hammer
-2 | Sence The Plate
-3 | Indication LED
-4 | Sound Range
-5 | Bluetooth Connection
-6 | Sence The Water
-7 | Switch On/Off
-8 | Create Sound Using Plate Hammer
-9 | Teertha Distrubution
-
+create sound using plate and hammer | Hold the hammer
+Thirtha distrubution | Sence the plate
+  | Indication LED
+  | Sound range
+  | Bluetooth connection
+  | Sense the water
+  | Swith on/off mechanism
+  | Create sound using plate and hammer
+  | Thirtha distrubution.
 
 <!--EndFragment-->
 </body>
-
 </html>
 
 ### B. Function Tree
