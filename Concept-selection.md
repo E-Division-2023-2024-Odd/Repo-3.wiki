@@ -183,24 +183,24 @@ td
 SI NO | Objective | Score Allocated | Justification for the Score |  
 -- | -- | -- | -- | --
 1 | Safety | [+++] | As   It Is Automatic,It Is Safe To Handle |  
-1 | Ease   of use | [++] | As   It is Automatic,It Is Ease To Use |  
+1 | Semi-Automatic | [++] | As   It is Automatic,It Is Ease To Use |  
 1 | Portability | [-] | As   It Is Hand Like Structure ,Hence It Is Not Easy To Portable |  
-1 | Use   of standard parts | [--] | As   It Is Automatic ,IT Not Requires Standard Parts |  
+1 | Remote Controller | [--] | As   It Is Automatic ,IT Not Requires Standard Parts |  
 1 | Cost | [+] | It   Not Requires Standard Parts,its   Cost Low |  
 2 | Safety | [-] | As   it is Hydraulic Machine,it is   Not Safe Because Of Lubricant Are Used |  
-2 | Ease   of use | [+++] | As   It Hydraulic Machine ,It Is easy to use |  
+2 | Semi-Automatic | [+++] | As   It Hydraulic Machine ,It Is easy to use |  
 2 | Portability | [+] | As   It Hydraulic Machine , Hence It Is Much Portable |  
-2 | Use   of standard parts | [--] | As   It Hydraulic Machine, It Not Requires Standard Parts |  
+2 |Remote Controller | [--] | As   It Hydraulic Machine, It Not Requires Standard Parts |  
 2 | Cost | [+++] | It   Cost Is High |  
 3 | Safety | datum | Used   As Referance |  
-3 | Ease   of use | datum | Used   As Referance |  
+3 | Semi-Automatic | datum | Used   As Referance |  
 3 | Portability | datum | Used   As Referance |  
-3 | Use   of standard parts | datum | Used   As Referance |  
+3 | Remote Controller | datum | Used   As Referance |  
 3 | Cost | datum | Used   As Referance |  
 4 | Safety | [++] | Easy   To Use And Does Not Cause Any Harm To User |  
-4 | Ease   of use | [++] | It   Is Easy To Use |  
+4 | Semi-Automatic | [++] | It   Is Easy To Use |  
 4 | Portability | [++] | The   Machine Is Portable And Easy To Use |  
-4 | Use   of standard parts | [---] | It   Does Not Requires Standard Parts |  
+4 | Remote Controller | [---] | It   Does Not Requires Standard Parts |  
 4 | Cost | [-] | It   Does Not Requires Standard Parts,Hence It   is Low Cost |  
 
 
@@ -209,3 +209,8 @@ SI NO | Objective | Score Allocated | Justification for the Score |  
 </body>
 
 </html>
+
+# C Function Clustering
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-3/assets/147840247/8c63e4fd-bd83-4bec-b495-913704b4c7a5)
+
+
