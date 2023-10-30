@@ -3,7 +3,7 @@
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-Design Objectives | Weights | FIXED | ROTATION | PORTABLE | Design 4
+Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
 -- | -- | -- | -- | -- | --
 Safety | 7 | [+++] | [-] | datum | [++]
 Ease of use | 6 | [++] | [+++] | datum | [++]
