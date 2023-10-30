@@ -19,7 +19,7 @@
 8 | It should be voice controller or remote controller? | remote controller | yes |   |  
 9 | Do you want machine to contain any devotional songs? | NO |   | yes |  
 10 | What should be the weight of the machine? | within 6kg |   |   | yes
-
+11 |These Device is Safe or Not? |Safe |yes |   |   |
 <!--EndFragment-->
 </body>
 </html>
