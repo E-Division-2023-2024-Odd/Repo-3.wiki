@@ -7,7 +7,7 @@
 Functions from User Perspective | Functions from Designer perspective
 -- | --
 create sound using plate and hammer | Hold the hammer
-Thirtha distrubution | Sence the plate
+Thirtha distrubution | Sense the plate
   | Indication LED
   | Sound range
   | Bluetooth connection
