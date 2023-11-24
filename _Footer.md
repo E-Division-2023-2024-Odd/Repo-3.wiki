@@ -99,3 +99,24 @@ Control Mechanism
 └─> Adjusting Gear Interaction
 
 
+
+
+
+
+•	 SPRING
+    
+   1.Choose Spring Type: Determine the type of spring based on its application - compression, tension/extension, or torsion.
+
+   2.Spring Material Selection: Choose the appropriate material based on its properties.
+
+   3.Design and Production: Design specifications and manufacturing process for the spring.
+
+   4.Installation: Mounting the spring into equipment or systems.
+
+   5.Functionality: The primary function of the spring - applying elastic force, storing or absorbing energy
+.
+   6.Maintenance: Regular inspection to ensure proper functioning and identify any wear or damage.
+
+
+
+
