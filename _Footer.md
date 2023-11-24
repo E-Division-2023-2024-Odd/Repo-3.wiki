@@ -37,7 +37,7 @@
 
 
 
-*GEAR MOTOR CAP
+•GEAR MOTOR CAP
    
              Rotate Gear
              └─> Transmission Engagement
@@ -48,7 +48,7 @@
  
 
 
-*DC MOTOR BASE
+•DC MOTOR BASE
  
 
 DC MOTOR BASE
@@ -82,7 +82,7 @@ DC MOTOR BASE
 
 
 
-* DRIVEN ELECTRONIC SPINNING WHEEL
+• DRIVEN ELECTRONIC SPINNING WHEEL
 
                            User Input for Spinning Parameters
                            Interface Processing
@@ -122,7 +122,7 @@ Control Mechanism
 
 
 
-•	 SPRING
+•SPRING
     
    1.Choose Spring Type: Determine the type of spring based on its application - compression, tension/extension, or torsion.
                         
