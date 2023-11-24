@@ -59,6 +59,10 @@ DC MOTOR BASE
        └─> Feedback to Controller
 
 
+
+
+
+
 * DRIVEN ELECTRONIC SPINNING WHEEL
 
                            User Input for Spinning Parameters
@@ -72,5 +76,26 @@ DC MOTOR BASE
 
 
 
+• GEAR RACKS
+
+
+
+
+Gear Interaction
+      
+├─> Meshing with Gear Rack
+└─> Transmit Motion to Gear Rack
+└─> Linear Motion Conversion
+└─> Translate Rotation into Linear Motion
+
+
+Gear Rack Operation
+
+└─> Linear Motion Application
+└─> Moving Objects or Components
+
+Control Mechanism
+└─> Speed and Direction Regulation
+└─> Adjusting Gear Interaction
 
 
