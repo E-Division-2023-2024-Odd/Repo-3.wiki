@@ -52,10 +52,25 @@ DC MOTOR BASE
        └─> Output Torque
 
 ─>OUTPUT FUNCTIONALITY
-        └─> Applied to Machine/Device
+        └─> Applied to Machine/Device# ## ### 
 
 ─>FEEDBACK MECHANISM
        └─> Sensors (Speed, Position, etc.)
        └─> Feedback to Controller
+
+
+* DRIVEN ELECTRONIC SPINNING WHEEL
+
+                           User Input for Spinning Parameters
+                           Interface Processing
+	                   Motor Control
+                           Yarn Handling  
+                           Quality Control
+                           Safety Checks
+
+
+
+
+
 
 
