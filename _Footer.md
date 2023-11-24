@@ -40,21 +40,21 @@ DC MOTOR BASE
       └─> Check Overload, Voltage, etc
 
 
-─> Motor Control
+─> MOTOR CONTROL
        ├─> Power Supply
        └─> Provide Voltage to Motor
        └─> Motor Driver
        └─> Activate/Control Motor
 
 
-─> Rotational Motion
+─> ROTATIONAL MOTION
        └─> Motor Shaft Rotation
        └─> Output Torque
 
-─> Output Functionality
+─>OUTPUT FUNCTIONALITY
         └─> Applied to Machine/Device
 
-─> Feedback Mechanism
+─>FEEDBACK MECHANISM
        └─> Sensors (Speed, Position, etc.)
        └─> Feedback to Controller
 
