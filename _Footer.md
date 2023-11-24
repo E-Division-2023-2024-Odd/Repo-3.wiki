@@ -51,7 +51,7 @@
 •DC MOTOR BASE
  
 
-DC MOTOR BASE
+
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-3/assets/148063376/82cc153a-59ca-4e7f-aed8-ad3145964edd)
 
 
@@ -87,14 +87,7 @@ Gear Interaction
 
 Gear Rack Operation
 
-└─> Linear Motion Application
-└─> Moving Objects or Components
-
-Control Mechanism
-└─> Speed and Direction Regulation
-└─> Adjusting Gear Interaction
-
-
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-3/assets/148063376/a6db4576-a847-41e5-968b-51d12560af0c)
 
 
 
