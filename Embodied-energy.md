@@ -1,1 +1,1 @@
-|Consumable|Length|
+consumable
