@@ -1,1 +1,1 @@
-|Foam sheet
+|Consumable|Length|
