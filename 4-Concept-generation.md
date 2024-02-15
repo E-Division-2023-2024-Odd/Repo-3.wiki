@@ -22,7 +22,8 @@ Thirtha distrubution | Sense the plate
 
 ### B. Function Tree
 
-![image](https://github.com/E-Division-2023-2024-Odd/Repo-3/assets/147840247/b87f39bf-6742-444c-ae80-1c77e26cbf75)
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-3/assets/147840247/535dba3b-dc80-479b-87ee-f1a6f0a93af3)
+
 
 ### C. Morphological chart
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-3/assets/147840247/1ae9cc9b-e028-419e-a7f3-d68ba558e306)
